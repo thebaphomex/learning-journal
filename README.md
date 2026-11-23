@@ -19,9 +19,11 @@ This repository will document my learning journey, including:
 
 ## Current Progress
 
-**Week 2 — From Click to App**
+## Current Progress
 
-I'm learning what an operating system does, how it organizes files and folders, and what happens behind the scenes when I open an app. I'm also practicing using PowerShell to see which processes and services are running in Windows.
+**Week 3 — The Internet And The Web**
+
+I'm learning what happens behind the scenes when I open a website, from how DNS looks up its address to how packets travel across networks and how my browser requests the page. I'm also practicing using `ipconfig`, `ping`, `nslookup`, and `tracert` to see how my Windows PC connects and where to start when something goes wrong.
 
 ## My Goal
 
