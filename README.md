@@ -21,9 +21,9 @@ This repository will document my learning journey, including:
 
 ## Current Progress
 
-**Week 3 — The Internet And The Web**
+**Week 4 — Introduction to Linux and the Command Line**
 
-I'm learning what happens behind the scenes when I open a website, from how DNS looks up its address to how packets travel across networks and how my browser requests the page. I'm also practicing using `ipconfig`, `ping`, `nslookup`, and `tracert` to see how my Windows PC connects and where to start when something goes wrong.
+I'm learning how Linux works, how virtual machines allow me to run a separate operating system on my computer, and how snapshots help me recover from mistakes. I'm also learning to use the Linux terminal to navigate directories, create and manage files, and perform everyday tasks using commands instead of a graphical interface.
 
 ## My Goal
 
