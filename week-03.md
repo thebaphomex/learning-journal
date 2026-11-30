@@ -20,7 +20,7 @@ I followed the trip from typing the address to seeing the page. The browser need
 4. **Web request.** Chrome DevTools showed `GET`, `200 OK`, and type `document` for the main `example.com` response. I saw 3 request entries for `example.com` and 99 for `pepsi.com` in those captures. I also investigated a `307` internal HTTPS upgrade using the `HttpsUpgrades` header. The browser lab wrap-up was 3/3 after corrections.
 5. **Certificate.** I checked the hostname `example.com`, the issuer **Cloudflare TLS Issuing ECC CA 3**, and the expiration date **February 22, 2027**. Those checks helped me explain how the browser authenticates the connection to the hostname.
 
-**Final diagram** · [IMG_4254.jpg](https://drive.google.com/file/d/1DEPbcioycML7_iQaC07-dvYevW1o9YeN/view?usp=drivesdk) (private evidence)
+**Final diagram** · [IMG_4254.jpg](https://drive.google.com/file/d/1DEPbcioycML7_iQaC07-dvYevW1o9YeN/view?usp=drive_link)
 
 **My final website explanation**
 
@@ -40,4 +40,4 @@ I’m more confident explaining the steps behind things I take for granted, from
 
 I completed *Learning PowerShell* on LinkedIn Learning and earned my first certificate of completion. It was the first course I finished outside my IT training roadmap. The course ran 1 hour and 23 minutes, and I finished it on November 29, 2026, Pacific time (November 30 on the certificate, which uses UTC).
 
-[View my Learning PowerShell certificate of completion (private image)](https://drive.google.com/file/d/1CJFjyQGVi64e_bkHlgK-FO-wrJ6gjSX7/view?usp=drivesdk)
+[View my Certificate](https://drive.google.com/file/d/1CJFjyQGVi64e_bkHlgK-FO-wrJ6gjSX7/view?usp=sharing)
